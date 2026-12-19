@@ -1,6 +1,9 @@
 # Build output
 dist/
 
+# Rust build output
+target/
+
 # IDE
 .vs/
 *.user
