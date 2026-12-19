@@ -1,0 +1,11 @@
+# Build output
+dist/
+
+# IDE
+.vs/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+Desktop.ini
