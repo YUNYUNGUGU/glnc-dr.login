@@ -1,5 +1,5 @@
 * text=auto
-*.rs text eol=lf
+*.rs text eol=lf linguist-language=Rust
 *.toml text eol=lf
 *.md text eol=lf
 *.bat text eol=crlf
