@@ -2,6 +2,10 @@
 
 桂林师范学院校园网自动登录工具，基于 .NET Framework 4.x WinForms 开发。
 
+## 预览
+
+![软件截图](docs/screenshot.png)
+
 ## 功能
 
 - 校园网自动登录/断线重连
